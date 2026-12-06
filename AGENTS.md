@@ -30,6 +30,9 @@ floor `go mod tidy` enforces); the go-version-auto-configure "patch component"
 warning there is a Go-rule necessity, not a preference (other modules stay
 `go 1.27`).
 
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
+
 ## Architecture
 
 ### Core Types

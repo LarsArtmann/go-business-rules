@@ -58,11 +58,11 @@ returns the _degree_ of failure.
 
 ## Anti-Language (words this repo deliberately does NOT use)
 
-| Banned | Say instead | Why |
-| ------ | ----------- | --- |
-| router / routing | fact producer | Fact producer row: "The library's role in event-driven systems: emits facts, never routes — no command/dispatch machinery, by design" |
-| dispatcher / dispatch | Listener / Stream | Consumers subscribe (`WithListener`, `ValidatorBuilder.Stream`); the library never hands an event to a named handler |
-| command bus | fact producer (events only) | Fact producer row: "No command/dispatch machinery, by design" — the sealed events (RuleEvaluated, ValidationCompleted) are facts, not commands to execute |
+| Banned                | Say instead                 | Why                                                                                                                                                       |
+| --------------------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| router / routing      | fact producer               | Fact producer row: "The library's role in event-driven systems: emits facts, never routes — no command/dispatch machinery, by design"                     |
+| dispatcher / dispatch | Listener / Stream           | Consumers subscribe (`WithListener`, `ValidatorBuilder.Stream`); the library never hands an event to a named handler                                      |
+| command bus           | fact producer (events only) | Fact producer row: "No command/dispatch machinery, by design" — the sealed events (RuleEvaluated, ValidationCompleted) are facts, not commands to execute |
 
 ---
 
